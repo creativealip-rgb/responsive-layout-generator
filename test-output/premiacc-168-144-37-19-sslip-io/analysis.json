@@ -1,0 +1,41 @@
+{
+  "url": "https://premiacc.168-144-37-19.sslip.io/",
+  "layout_type": "ecommerce",
+  "analysis": {
+    "has_sidebar": false,
+    "has_nav": false,
+    "has_hero": false,
+    "has_grid": true,
+    "has_footer": true,
+    "grid_cols": 2,
+    "nav_type": "horizontal",
+    "sections": []
+  },
+  "decisions": [
+    {
+      "element": "Content Grid",
+      "mobile": "1 column (stacked)",
+      "tablet": "1-2 columns",
+      "desktop": "2 columns"
+    },
+    {
+      "element": "Footer",
+      "mobile": "Stacked sections",
+      "tablet": "2-column grid",
+      "desktop": "3-4 column grid"
+    },
+    {
+      "element": "Content Area",
+      "mobile": "Full width, 16px padding",
+      "tablet": "Full width, 24px padding",
+      "desktop": "Max 1280px centered, 32px padding"
+    },
+    {
+      "element": "Typography",
+      "mobile": "H1: 28px, Body: 16px",
+      "tablet": "H1: 36px, Body: 16px",
+      "desktop": "H1: 48px, Body: 16px"
+    }
+  ],
+  "generated_at": "2026-06-21T16:12:59.615855"
+}
